@@ -27,7 +27,8 @@
 
 ### Блок-схема
 
-<img width="1290" height="1502" alt="Диаграмма без названия drawio (9)" src="https://github.com/user-attachments/assets/09ba427d-c0e7-427d-975d-c915d0fd2eda" />
+<img width="869" height="970" alt="12" src="https://github.com/user-attachments/assets/0d7f156e-498a-47be-8d30-d30784275173" />
+
 
 
 ## 2. Реализация программы
